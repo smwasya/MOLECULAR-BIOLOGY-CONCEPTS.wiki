@@ -4,15 +4,7 @@ Welcome to the Bioinformatics_journey wiki!
 ### 1. What is DNA?
 DNA, (deoxyribonucleic acid), is a group of molecules in organisms that is responsible for carrying  the hereditary materials or the genetic instructions from parents to offspring for the development and function of an organism. Its is mostly located in the cell nucleus (where it is called nuclear DNA), but a small amount of DNA is located in the mitochondria (where it is called mitochondrial DNA). The information in DNA is stored as a code made up of four chemical bases: adenine (A), guanine (G), cytosine (C), and thymine (T). Each base is  also attached to a sugar molecule and a phosphate molecule. Together, a base, sugar, and phosphate are called a nucleotide.  
 ****
-### 2. Structure of DNA 
-Nucleotides are arranged in two long strands that twist into the shape of a spiral ladder called a double helix, this double-stranded helix is held together by weak hydrogen bonds between purine-pyrimidine nucleotide base pairs: adenine(A) paired with thymine(T), and guanine(G) paired with cytosine(C).
-
-The DNA molecules are are extremely long and hence without the packaging , they cannot fit into cells. Thus, DNA is tightly coiled to produce formations referred to as chromosomes, (where each chromosome has a single DNA molecule.
-Among the three components of DNA structure (a base, sugar, and phosphate), sugar is the one which forms the backbone of the DNA molecule.
-
-![Screenshot (33)](https://user-images.githubusercontent.com/108945568/180703710-25c1224a-2430-4a9f-a8c4-b3f896c4daae.png)
-
-
+### 
 ### 3. Differences between DNA and RNA
 ||DNA (Deoxyribonucleic acid) | RNA (Ribonucleic acid)
 |--|---|---|
