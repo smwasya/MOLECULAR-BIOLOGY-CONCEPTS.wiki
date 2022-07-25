@@ -10,10 +10,7 @@ DNA, (deoxyribonucleic acid), is a group of molecules in organisms that is respo
 ***
 ### us causing them to degenerate.
 ****
-### 6. What are mutations
-Mutations are changes in the DNA sequence of an organism / induced misspelling of the DNA sequence. 
-
-Mutations can result from errors in DNA replication during cell division, exposure to mutagens or a viral infection.
+###
 ***
 ### 7. Different types of mutations
 
